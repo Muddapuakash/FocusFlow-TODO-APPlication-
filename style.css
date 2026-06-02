@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #d27373, #000000);
+    font-family: "Outfit", sans-serif;
+    min-height: 100vh;
+}
+
+.todo-card {
+    background: #ededed;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.app-title {
+    color: #0a0a0a;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.app-subtitle {
+    color: #6b7280;
+}
+
+.logo-icon {
+    font-size: 2rem;
+    color: #4f46e5;
+}
+
+
+
+.form-control {
+    border-radius: 10px;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #4f46e5;
+}
+
+.btn-primary {
+    background: #4f46e5;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #4338ca;
+}
+
+.btn-filter {
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+}
+
+.btn-filter.active {
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+.todo-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.todo-item {
+    background: #f5f7fb;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.empty-state-icon {
+    font-size: 4rem;
+    color: #4f46e5;
+}
+
+
+
+@media (max-width: 768px) {
+    .app-title {
+        font-size: 1.6rem;
+    }
+
+    .todo-card {
+        padding: 1.2rem !important;
+    }
+
+    .filter-section {
+        flex-direction: column;
+        align-items: stretch !important;
+    }
+
+    .btn-filter {
+        flex: 1;
+    }
+}
+
+@media (max-width: 576px) {
+    .app-title {
+        font-size: 1.4rem;
+    }
+
+    .app-subtitle {
+        font-size: 0.9rem;
+    }
+
+
+
+    .btn-primary {
+        padding: 10px 15px;
+    }
+}

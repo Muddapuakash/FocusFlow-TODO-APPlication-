@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow — Elegant Todo Application</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <main class="container min-vh-100 d-flex align-items-center justify-content-center py-5 app-container">
+        <div class="row w-100 justify-content-center">
+            <div class="col-12 col-md-10 col-lg-7 col-xl-6">
+
+
+                <div class="todo-card p-4 p-sm-5" id="main-card">
+
+                    <header class="text-center mb-4">
+                        <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+                            <div class="logo-icon-wrapper">
+                                <i class="bi bi-check2-circle logo-icon"></i>
+                            </div>
+                            <h1 class="app-title m-0">FocusFlow</h1>
+                        </div>
+                        <p class="app-subtitle text-muted mb-0">Organize your thoughts, elevate your productivity.</p>
+                    </header>
+
+
+
+
+                    <section class="form-section mb-4">
+                        <form id="todo-form" class="needs-validation" novalidate>
+                            <div class="input-group input-group-lg search-shadow">
+                                <span class="input-group-text bg-white border-end-0 pe-2">
+                                    <i class="bi bi-pencil-square text-muted"></i>
+                                </span>
+                                <input type="text" id="todo-input" class="form-control border-start-0 ps-2"
+                                    placeholder="What needs to be done?" required autocomplete="off" maxlength="100">
+                                <button class="btn btn-primary px-4 d-flex align-items-center gap-2" type="submit"
+                                    id="add-todo-btn">
+                                    <i class="bi bi-plus-lg"></i>
+                                    <span class="d-none d-sm-inline">Add Task</span>
+                                </button>
+                            </div>
+                        </form>
+                    </section>
+
+
+                    <section
+                        class="filter-section d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4 border-bottom pb-3">
+                        <div class="d-flex gap-2" id="filter-tabs" role="tablist">
+                            <button class="btn btn-filter active" id="filter-all" data-filter="all" role="tab"
+                                aria-selected="true">
+                                All <span class="badge bg-secondary ms-1" id="count-all">0</span>
+                            </button>
+                            <button class="btn btn-filter" id="filter-active" data-filter="active" role="tab"
+                                aria-selected="false">
+                                Active <span class="badge bg-secondary ms-1" id="count-active">0</span>
+                            </button>
+                            <button class="btn btn-filter" id="filter-completed" data-filter="completed" role="tab"
+                                aria-selected="false">
+                                Completed <span class="badge bg-secondary ms-1" id="count-completed">0</span>
+                            </button>
+                        </div>
+
+                        <button
+                            class="btn btn-sm btn-outline-danger d-flex align-items-center gap-1 opacity-75 hover-opacity-100"
+                            id="clear-completed-btn" title="Clear all completed tasks">
+                            <i class="bi bi-trash3"></i>
+                            <span>Clear Completed</span>
+                        </button>
+                    </section>
+
+
+                    <section class="todo-list-wrapper">
+                        <ul id="todo-list" class="todo-list-container list-unstyled m-0">
+
+                        </ul>
+
+                        <div id="empty-state" class="empty-state text-center py-5 d-none">
+                            <div class="empty-state-icon-wrapper mb-3">
+                                <i class="bi bi-journal-check empty-state-icon"></i>
+                            </div>
+                            <h5 class="empty-state-title">Your list is clear!</h5>
+                            <p class="empty-state-subtitle text-muted px-4">There are no tasks to display. Add a new
+                                task to get
+                                organized and focused.</p>
+                        </div>
+                    </section>
+
+                </div>
+
+
+                <footer class="text-center mt-4">
+                    <p class="text-white-50 small mb-0">FocusFlow &copy; 2026. Designed for peak productivity.</p>
+                </footer>
+
+            </div>
+        </div>
+    </main>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
